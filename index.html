@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Quiz Challenge</title>
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Optionally add a Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Home Screen -->
+        <div class="screen active" id="homeScreen">
+            <h1>🧠 Ultimate Quiz Challenge</h1>
+            <p class="subtitle">Test your knowledge across multiple topics!</p>
+            <div style="text-align: center; margin: 2rem 0;">
+                <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 1rem;">
+                    • 100 unique questions across various topics<br>
+                    • 20 random questions per quiz<br>
+                    • 30 seconds per question<br>
+                    • Track your progress and statistics
+                </p>
+            </div>
+            <button class="start-btn" onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen" id="quizScreen">
+            <div class="quiz-header">
+                <div class="question-info">
+                    <span id="questionNumber">Question 1 of 20</span>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="timer" id="timer">30</div>
+            </div>
+            
+            <div class="question-container">
+                <div class="question-number">Question <span id="currentQuestion">1</span> of 20</div>
+                <div class="question" id="question">Loading question...</div>
+                <div class="answers" id="answers">
+                    <!-- Answers will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div class="screen" id="resultsScreen">
+            <div class="results">
+                <h1>🎉 Quiz Complete!</h1>
+                <div class="score" id="finalScore">0/20</div>
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-value" id="correctAnswers">0</div>
+                        <div class="stat-label">Correct Answers</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="incorrectAnswers">0</div>
+                        <div class="stat-label">Incorrect Answers</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="percentage">0%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="totalTime">0s</div>
+                        <div class="stat-label">Total Time</div>
+                    </div>
+                </div>
+                <button class="restart-btn" onclick="restartQuiz()">Take Another Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Links -->
+    <script src="main.js"></script>
+</body>
+</html>
